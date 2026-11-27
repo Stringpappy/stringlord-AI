@@ -1,4 +1,4 @@
-# Fellow AI Chat API
+# Stringlord AI Chat API
 
 FastAPI backend with Gemini chat, email/password authentication, and account-scoped saved conversations.
 
